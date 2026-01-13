@@ -1,0 +1,11 @@
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.mainContent {
+    flex: 1;
+    padding: 40px;
+    background: radial-gradient(circle at 50% 10%, rgba(207, 0, 0, 0.05), transparent 50%);
+}

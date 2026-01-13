@@ -1,0 +1,22 @@
+FANTOM STORE LAUNCHER - END USER LICENSE AGREEMENT
+
+IMPORTANT: PLEASE READ THIS LICENSE CAREFULLY BEFORE USING THIS SOFTWARE.
+
+1. LICENSE GRANT
+FANTOM Store grants you a revocable, non-exclusive, non-transferable, limited license to download, install, and use the Application strictly in accordance with the terms of this Agreement.
+
+2. RESTRICTIONS
+You agree not to, and you will not permit others to:
+(a) license, sell, rent, lease,, assign, distribute, transmit, host, outsource, disclose, or otherwise commercially exploit the Application.
+(b) modify, make derivative works of, disassemble, decrypt, reverse compile or reverse engineer any part of the Application.
+
+3. INTELLECTUAL PROPERTY
+The Application, including without limitation all copyrights, patents, trademarks, trade secrets, and other intellectual property rights are, and shall remain, the sole and exclusive property of FANTOM Store.
+
+4. UPDATES
+The Application includes an automatic update feature that checks for, downloads, and installs updates automatically. By using the Application, you agree to receive such updates.
+
+5. TERMINATION
+We may terminate your access to the Application immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms.
+
+Do you agree to these terms?

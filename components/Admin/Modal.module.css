@@ -1,0 +1,138 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal {
+    background: #151515;
+    border: 1px solid var(--border-color);
+    width: 90%;
+    max-width: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.header button {
+    background: none;
+    border: none;
+    color: var(--color-text-secondary);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inputGroup label {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}
+
+.inputGroup input[type="text"],
+.inputGroup input[type="number"],
+.inputGroup select {
+    padding: 12px;
+    background: #0a0a0a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+    outline: none;
+    transition: 0.2s;
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus {
+    border-color: var(--color-accent);
+}
+
+.fileUpload input {
+    display: none;
+}
+
+.fileUpload label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    border: 2px dashed #333;
+    border-radius: 8px;
+    cursor: pointer;
+    color: var(--color-text-secondary);
+    background: rgba(255, 255, 255, 0.02);
+    transition: 0.2s;
+}
+
+.fileUpload label:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.footer {
+    padding: 20px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.cancelBtn {
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.saveBtn {
+    padding: 10px 20px;
+    background: var(--color-accent);
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.saveBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.saveBtn:hover:not(:disabled) {
+    background: #ff0000;
+}

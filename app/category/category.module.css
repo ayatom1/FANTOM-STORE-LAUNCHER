@@ -1,0 +1,29 @@
+.container {
+    padding: 40px;
+    min-height: 100vh;
+    margin-left: 260px;
+    /* Sidebar offset */
+    width: calc(100% - 260px);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    font-size: 1.2rem;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+}
